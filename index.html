@@ -60,7 +60,7 @@
   .skills { display: flex; gap: 12px; flex-wrap: wrap; }
   .skill { background: var(--card); border: 1px solid #e6e9f0; padding: 10px 16px; border-radius: 10px; font-weight: 600; font-size: .92rem; color: var(--color-dark); box-shadow: var(--shadow); }
 
-  /* Services */
+  /* Services & Projects & Certifications */
   .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; }
   .service { background: var(--card); border-radius: var(--radius); padding: 22px; box-shadow: var(--shadow); transition: transform .2s ease, box-shadow .2s ease; }
   .service:hover { transform: translateY(-4px); box-shadow: var(--shadow-hover); }
@@ -68,7 +68,6 @@
   .service h3 { margin: 0 0 6px; font-size: 1.02rem; color: var(--color-dark); }
   .service p { margin: 0; color: var(--muted); font-size: .92rem; }
 
-  /* Projects */
   .card { display: block; background: var(--card); border-radius: var(--radius); padding: 20px; text-decoration: none; color: inherit; border: 1px solid #e6e9f0; box-shadow: var(--shadow); transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
   .card:hover { border-color: var(--color); transform: translateY(-4px); box-shadow: var(--shadow-hover); }
   .card .top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
@@ -114,6 +113,7 @@
         <a href="#sobre-mi">Sobre mí</a>
         <a href="#servicios">Servicios</a>
         <a href="#proyectos">Proyectos</a>
+        <a href="#certificaciones">Certificaciones</a>
         <a href="#contacto">Contacto</a>
       </div>
     </div>
@@ -218,6 +218,20 @@
         <div class="top"><h3>juego-laberinto</h3><span class="gh">Release v1 ↗</span></div>
         <p>Laberinto 3D construido con Panda3D.</p>
         <div class="tags"><span class="tag">Panda3D</span><span class="tag">3D</span></div>
+      </a>
+    </div>
+  </section>
+
+  <section id="certificaciones" class="reveal">
+    <div class="section-head">
+      <div class="eyebrow">Credenciales</div>
+      <h2>Certificaciones</h2>
+    </div>
+    <div class="grid">
+      <a class="card" href="https://verify.openedg.org/?id=hNaE.C0BX.upi4" target="_blank" rel="noopener">
+        <div class="top"><h3>PCEP</h3><span class="gh">Verificar ↗</span></div>
+        <p>Certified Entry-Level Python Programmer (OpenEDG / Python Institute).</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">OpenEDG</span></div>
       </a>
     </div>
   </section>
